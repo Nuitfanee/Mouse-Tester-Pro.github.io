@@ -1,0 +1,32 @@
+/* Wavy Lines background (SVG multiple paths) — adapted to be a non-intrusive page background */
+.bg-waves{
+  --x: -0.5rem;
+  --y: 50%;
+  position: fixed;
+  inset: 0;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* 已移除跟随鼠标的小圆点（.bg-waves:before） */
+.bg-waves svg{
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.bg-waves svg path{
+  fill: none;
+  stroke: var(--ink-color);
+
+  stroke-width: 1px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.bg-waves *{ pointer-events: none; }
